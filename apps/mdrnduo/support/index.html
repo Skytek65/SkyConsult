@@ -25,19 +25,19 @@
 </header>
 <main id="main">
 <article class="wrap document">
-<p class="label">Support</p>
 <h1>MdrnDuo Support</h1>
 <p class="lead">Help with setting up computers, connecting, and MdrnDuo Pro. Can&rsquo;t find your answer? Email <a href="mailto:skytekappledev@gmail.com">skytekappledev@gmail.com</a> and include your device model, operating system version, MdrnDuo version and what you are connecting to.</p>
+<nav class="document-links" aria-label="On this page"><a href="#setup">Setup</a><a href="#troubleshooting">Troubleshooting</a><a href="#purchases">Purchases</a></nav>
 
-<section><h2>Get your computer ready</h2>
+<section id="setup"><h2>Get your computer ready</h2>
 <p>On first launch, choose Mac, Windows PC or Linux server. Follow the instructions, then choose <strong>Add computer</strong> to open the editor with the protocol and port filled in. Enter your address and login. You can replay the guide from Settings.</p>
 <details><summary>Mac</summary><p>Open System Settings &rsaquo; General &rsaquo; Sharing and turn on <strong>Screen Sharing</strong> (or Remote Management). In MdrnDuo, add the Mac with its name or IP address, choose VNC, and sign in with your Mac account name and password, or with a VNC password if you set one.</p></details>
 <details><summary>Windows</summary><p>Turn on <strong>Remote Desktop</strong> in Settings &rsaquo; System &rsaquo; Remote Desktop (available on Windows Pro, Enterprise and Education). In MdrnDuo, choose Remote Desktop and sign in with a Windows account that is allowed to connect. On Windows Home, install a VNC server instead and choose VNC.</p></details>
-<details><summary>Linux and Raspberry Pi</summary><p>Turn on a VNC server, for example with Raspberry Pi Configuration &rsaquo; Interfaces &rsaquo; VNC on Raspberry Pi OS, or a VNC server package on other distributions. Then add the computer in MdrnDuo with its address and VNC port (usually 5900).</p></details>
+<details><summary>Linux and Raspberry Pi</summary><p>Enable SSH for terminal access, then enter the server address and SSH port in MdrnDuo. To share a graphical desktop, enable a VNC server and enter its address and VNC port instead.</p></details>
 <details><summary>Connecting away from home</summary><p>MdrnDuo connects directly to the address you enter. To reach a computer outside your home or office network, use a VPN you already trust, such as Tailscale, and connect to the computer&rsquo;s VPN address. Avoid exposing VNC directly to the internet.</p></details>
 </section>
 
-<section><h2>Troubleshooting</h2>
+<section id="troubleshooting"><h2>Troubleshooting</h2>
 <details><summary>MdrnDuo can&rsquo;t find computers nearby</summary><p>Nearby discovery is part of MdrnDuo Pro and needs Local Network access. Check Settings &rsaquo; Privacy &amp; Security &rsaquo; Local Network &rsaquo; MdrnDuo. Some networks, such as guest Wi-Fi, block device discovery. You can always add a computer by its address.</p></details>
 <details><summary>&ldquo;Authentication rejected&rdquo;</summary><p>Check the username and password, and for Macs make sure your account is allowed in the Screen Sharing settings. For a VNC password, use the password configured on the VNC server.</p></details>
 <details><summary>Remote Desktop certificate warning</summary><p>The first time you connect, compare the certificate fingerprint with the one on your PC before trusting it. If a pinned fingerprint later changes unexpectedly, don&rsquo;t connect until you know why.</p></details>
@@ -45,7 +45,7 @@
 <details><summary>Copy and paste</summary><p>Standard VNC supports Latin-1 text. High Performance Screen Sharing can automatically exchange supported clipboard content when Shared clipboard is enabled. Clipboard sharing for Remote Desktop isn&rsquo;t available yet.</p></details>
 </section>
 
-<section><h2>MdrnDuo Pro</h2>
+<section id="purchases"><h2>MdrnDuo Pro</h2>
 <details><summary>Restore a purchase</summary><p>Open MdrnDuo Pro in the app and tap <strong>Restore purchases</strong> while signed in to the Apple Account you bought with.</p></details>
 <details><summary>Cancel a subscription</summary><p>Go to Settings &rsaquo; [your name] &rsaquo; Subscriptions &rsaquo; MdrnDuo on your iPhone and tap Cancel Subscription. Pro stays on until the end of the period you paid for.</p></details>
 <details><summary>Refunds</summary><p>Purchases are processed by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>

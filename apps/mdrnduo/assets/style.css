@@ -84,3 +84,21 @@ details[open] summary{margin-bottom:.6rem}
 .contact{background:linear-gradient(180deg,var(--raised),var(--surface));border:1px solid var(--line);border-radius:24px;padding:1.6rem;margin-top:1rem}
 @media (max-width:900px){.hero,.section-head,.pricing,.wide-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr 1fr}.limits{columns:1}.hero-art{order:-1}.phone{max-width:260px}}
 @media (max-width:560px){.cards,.plans{grid-template-columns:1fr}.masthead{flex-direction:column;align-items:flex-start}.masthead nav{justify-content:flex-start}}
+
+/* Shared reading layout for the support, privacy and terms pages. */
+.masthead { border-bottom: 1px solid var(--line); }
+.masthead nav a { background: transparent; }
+.masthead nav a[aria-current] { background: #a0efd0; border-color: #a0efd0; color: #11221c; }
+.document h1 { font-weight: 550; letter-spacing: -.05em; }
+.document section > h2 { font-weight: 550; }
+.document p + details { margin-top: .9rem; }
+.document-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.3rem;
+  margin-top: 1.5rem;
+  padding-block: .8rem;
+  border-block: 1px solid var(--line);
+}
+.document-links a { color: var(--text); }
+.document table { overflow-wrap: anywhere; }

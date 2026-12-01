@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MdrnDuo: Remote desktop and SSH</title>
 <meta name="description" content="Connect from iPhone, iPad or Mac to remote desktops and SSH servers.">
-<meta name="theme-color" content="#0b0f11">
+<meta name="theme-color" content="#0d1114">
 <link rel="canonical" href="https://skyconsult.dev/apps/mdrnduo/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="MdrnDuo: Remote desktop and SSH">
@@ -16,105 +16,156 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/home.css">
+<script defer src="assets/session-preview.js"></script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap masthead">
-<a class="brand" href="./"><img src="assets/icon-180.png" alt="" width="44" height="44"><span>MdrnDuo<small>Remote desktop</small></span></a>
-<nav aria-label="Primary"><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav>
+<header class="wrap home-header">
+  <a class="brand" href="./"><img src="assets/icon-180.png" width="44" height="44" alt=""><span>MdrnDuo</span></a>
+  <nav aria-label="Primary">
+    <a href="#workspace">See it in action</a>
+    <a href="#plans">Free &amp; Pro</a>
+    <a class="nav-support" href="support/">Support</a>
+  </nav>
 </header>
 <main id="main">
-<div class="wrap">
-<section class="hero" aria-labelledby="hero-title">
-<div>
-<p class="label">Remote desktop and SSH</p>
-<h1 id="hero-title">Connect to <span>your computers.</span></h1>
-<p class="pitch">Open a remote desktop over VNC or RDP, or sign in to an SSH terminal from your iPhone, iPad or Mac.</p>
-<div class="cta"><a class="button" href="support/">Setup help</a></div>
-</div>
-<div class="hero-art"><img class="phone" src="assets/shots/02-library.jpg" width="660" height="1434" alt="MdrnDuo library listing saved computers with open sessions and a live desktop preview."></div>
-</section>
-<p class="facts"><span>iOS and iPadOS 18+ · macOS 15+</span><span>VNC &middot; RDP &middot; SSH</span><span>No account</span><span>No ads or tracking</span></p>
-</div>
+  <section class="wrap opening" aria-labelledby="hero-title">
+    <div class="opening-copy">
+      <p class="label">Remote desktop &amp; SSH</p>
+      <h1 id="hero-title">Your computers.<br>
+        <em>Within reach.</em></h1>
+      <p class="opening-pitch">Open your Mac or Windows desktop, or sign in to a Linux server, from your iPhone, iPad or Mac.</p>
+      <div class="cta">
+        <a class="button" href="#workspace">Explore the app</a>
+        <a class="quiet-link" href="support/">Setup guide</a>
+      </div>
+    </div>
+    <div class="opening-art">
+      <div class="hero-desktop">
+        <img src="assets/shots/03-session.jpg" width="1434" height="660" alt="Remote desktop in landscape with the MdrnDuo control rail at the right edge." fetchpriority="high">
+      </div>
+      <div class="hero-library">
+        <img src="assets/shots/02-library.jpg" width="660" height="1434" alt="MdrnDuo library with saved computers, favorites, and an open session.">
+      </div>
+    </div>
+  </section>
 
-<section class="section wrap" aria-labelledby="session-title">
-<div class="section-head">
-<div><p class="label">The session</p><h2 id="session-title">A real desktop, built for touch.</h2></div>
-<p>Turn your iPhone sideways and work. Switch between direct touch and trackpad pointer, right-click, scroll and drag, and bring up Esc, Tab, arrows, Ctrl, Alt, Cmd and function keys when an app needs them. The control rail tucks away so the desktop gets the screen.</p>
-</div>
-<div class="wide-grid">
-<figure><img class="wide" src="assets/shots/03-session.jpg" width="1434" height="660" alt="A remote desktop session in landscape with the MdrnDuo control rail on the right." loading="lazy"><figcaption><h3>Control rail</h3><p>Keyboard, pointer mode, sessions and disconnect, a thumb away.</p></figcaption></figure>
-<figure><img class="wide" src="assets/shots/04-keyboard.jpg" width="1434" height="660" alt="The on-screen keyboard with a row of desktop keys including Esc, Tab, arrows, Ctrl, Alt, Cmd and F-keys." loading="lazy"><figcaption><h3>Desktop keys</h3><p>The keys a phone keyboard leaves out, ready above it.</p></figcaption></figure>
-</div>
-</section>
+  <dl class="wrap spec-strip">
+    <div><dt>Connect with</dt><dd>VNC · RDP · SSH</dd></div>
+    <div><dt>Use on</dt><dd>iPhone, iPad &amp; Mac</dd></div>
+    <div><dt>Requires</dt><dd>iOS / iPadOS 18+ · macOS 15+</dd></div>
+    <div><dt>Account</dt><dd>No MdrnDuo sign-in</dd></div>
+  </dl>
 
-<section class="section wrap" aria-labelledby="features-title">
-<div class="section-head">
-<div><p class="label">What it does</p><h2 id="features-title">Everything in one tidy library.</h2></div>
-<p>Save the computers you use, keep their passwords in Keychain, and open the one you need with a tap.</p>
-</div>
-<div class="cards">
-<article class="card"><h3>VNC and Remote Desktop</h3><p>Connect to Mac Screen Sharing, VNC servers on Windows, Linux and Raspberry Pi, and Windows Remote Desktop (RDP) hosts.</p></article>
-<article class="card"><h3>Keychain credentials</h3><p>Manage saved passwords and keys in Keychain. Choose whether to sync credentials through iCloud Keychain in Settings.</p></article>
-<article class="card"><h3>Library lock</h3><p>Optionally require device authentication before your saved computers appear.</p></article>
-<article class="card"><h3>Folders and favorites</h3><p>Group computers, star the ones you use most and edit each connection&rsquo;s quality, input and clipboard settings.</p></article>
-<article class="card"><h3>Pinned security</h3><p>Remote Desktop connections can be pinned to a verified certificate fingerprint so a changed server is caught, not trusted.</p></article>
-<article class="card"><h3>Backups you own</h3><p>Export and import your connection list as JSON, or import computers from a CSV file. Secrets are never included.</p></article>
-</div>
-</section>
+  <section id="workspace" class="wrap home-section workspace" aria-labelledby="workspace-title">
+    <div class="section-intro">
+      <div>
+        <p class="label">In a session</p>
+        <h2 id="workspace-title">A desktop built for touch.</h2>
+      </div>
+      <p>Turn your iPhone sideways for more room. Use the screen as a trackpad or tap the desktop directly. The control rail keeps session tools within reach and tucks away when you need more space.</p>
+    </div>
+    <div class="workspace-demo" data-session-preview>
+      <div class="preview-switch" role="group" aria-label="Choose a session preview" hidden>
+        <button type="button" aria-pressed="true" aria-controls="session-desktop">Desktop view</button>
+        <button type="button" aria-pressed="false" aria-controls="session-keyboard">Desktop keys</button>
+      </div>
+      <figure id="session-desktop" class="preview-panel">
+        <img src="assets/shots/03-session.jpg" width="1434" height="660" alt="Landscape remote desktop with the control rail alongside open windows." loading="lazy">
+        <figcaption><strong>Control rail</strong><p>Switch pointer modes, open the keyboard, or return to your library while the session stays connected.</p></figcaption>
+      </figure>
+      <figure id="session-keyboard" class="preview-panel">
+        <img src="assets/shots/04-keyboard.jpg" width="1434" height="660" alt="The on-screen keyboard includes a row of Esc, Tab, arrow and modifier keys." loading="lazy">
+        <figcaption><strong>Desktop keys</strong><p>Send Esc, Tab, arrows, Ctrl, Alt, Cmd and function keys from the on-screen keyboard.</p></figcaption>
+      </figure>
+    </div>
+  </section>
 
-<section class="section wrap" aria-labelledby="gallery-title">
-<div class="section-head">
-<div><p class="label">A closer look</p><h2 id="gallery-title">Simple from the first launch.</h2></div>
-<p>Choose a computer, follow its setup guide and enter its address. With Pro, you can also review your weekly connection history.</p>
-</div>
-<div class="gallery">
-<img src="assets/shots/01-welcome.jpg" width="647" height="1400" alt="First-run setup showing the Mac, Windows PC and Linux server choices." loading="lazy">
-<img src="assets/shots/05-connection-editor.jpg" width="660" height="1434" alt="Connection editor for a Remote Desktop computer." loading="lazy">
-<img src="assets/shots/07-weekly-insights.jpg" width="660" height="1434" alt="Weekly usage insights with a daily chart of connected time." loading="lazy">
-</div>
-</section>
+  <section class="wrap home-section first-connection" aria-labelledby="setup-title">
+    <div class="setup-copy">
+      <p class="label">First launch</p>
+      <h2 id="setup-title">From setup to screen.</h2>
+      <ol class="setup-steps">
+        <li><strong>Choose your computer</strong><p>Pick Mac, Windows PC or Linux server.</p></li>
+        <li><strong>Enable remote access</strong><p>Follow the guide for Screen Sharing, Windows Remote Desktop or SSH.</p></li>
+        <li><strong>Enter an address</strong><p>Review the prefilled protocol and port, then save the connection.</p></li>
+      </ol>
+      <a class="button" href="support/">Read the setup guide</a>
+    </div>
+    <div class="setup-art">
+      <img class="setup-screen" src="assets/shots/01-welcome.jpg" width="647" height="1400" alt="MdrnDuo onboarding with choices for Mac, Windows PC, and Linux server." loading="lazy">
+      <img class="editor-screen" src="assets/shots/05-connection-editor.jpg" width="660" height="1434" alt="The connection editor with host, protocol, and port settings." loading="lazy">
+    </div>
+  </section>
 
-<section class="section wrap" aria-labelledby="pro-title">
-<div class="pricing">
-<div>
-<p class="label">Free &amp; Pro</p>
-<h2 id="pro-title">Start free. Go Pro for your whole setup.</h2>
-<p>MdrnDuo Free includes single-session VNC and RDP, three saved computers, manual hostname or IP entry, trackpad and keyboard controls, and secure credential storage. There is no sign-in and no paywall at launch.</p>
-<p>Choose a monthly or yearly subscription, or a one-time lifetime purchase.</p>
-<p class="fine">The App Store shows the price for your country before you buy. Subscriptions renew automatically until canceled in your Apple Account settings. See the <a href="terms/">Terms</a>.</p>
-</div>
-<table class="compare">
-<thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
-<tbody>
-<tr><th scope="row">Saved computers</th><td>3</td><td>Unlimited</td></tr>
-<tr><th scope="row">Open sessions at once</th><td>1</td><td>Up to 8</td></tr>
-<tr><th scope="row">Nearby discovery (Bonjour and local scan)</th><td>&mdash;</td><td>Included</td></tr>
-<tr><th scope="row">iCloud connection sync (no passwords)</th><td>&mdash;</td><td>Included</td></tr>
-<tr><th scope="row">Weekly usage insights</th><td>&mdash;</td><td>Included</td></tr>
-</tbody>
-</table>
-</div>
-</section>
+  <section class="wrap home-section library-section" aria-labelledby="library-title">
+    <div class="section-intro">
+      <h2 id="library-title">A library for every computer.</h2>
+      <p>Group connections into folders, star the ones you use most, and tune input, picture quality, and clipboard settings for each computer.</p>
+    </div>
+    <div class="library-notes">
+      <article><h3>Passwords in Keychain</h3><p>Save passwords and SSH keys in Keychain. Control iCloud Keychain sync and optionally lock the library with device authentication.</p></article>
+      <article><h3>Server identity checks</h3><p>Confirm the RDP certificate before connecting. MdrnDuo flags a changed fingerprint so you can verify the host again.</p></article>
+      <article><h3>Portable backups</h3><p>Import computers from CSV or back up your library to JSON. Connection exports exclude passwords and private keys.</p></article>
+    </div>
+    <a class="quiet-link" href="privacy/">Read the privacy policy</a>
+  </section>
 
-<section class="section wrap" aria-labelledby="limits-title">
-<div class="section-head">
-<div><p class="label">Good to know</p><h2 id="limits-title">What you need, and what it doesn&rsquo;t do yet.</h2></div>
-<p>MdrnDuo is a client. The computer you connect to must already allow screen sharing, and your device must be able to reach it.</p>
-</div>
-<ul class="limits">
-<li>Your computer needs a VNC server (for example macOS Screen Sharing) or Windows Remote Desktop turned on for a desktop session, or an SSH service for a terminal session.</li>
-<li>Away from home, reach your computers through a VPN you already use, such as Tailscale. MdrnDuo does not provide a hosted relay service.</li>
-<li>Standard VNC supports Latin-1 clipboard text. High Performance Screen Sharing supports additional clipboard formats on compatible Macs. RDP clipboard and RD Gateway are unavailable.</li>
-<li>File transfers require a configured SFTP or SMB server.</li>
-<li>Remote audio requires a compatible Mac using High Performance Screen Sharing.</li>
-</ul>
-</section>
+  <section id="plans" class="wrap home-section plans-section" aria-labelledby="plans-title">
+    <div class="section-intro">
+      <h2 id="plans-title">Start with one session.<br>
+        Keep more open with Pro.</h2>
+      <p>Connect manually on the free plan. Pro adds nearby discovery, optional iCloud library sync, and weekly connection history.</p>
+    </div>
+    <div class="plan-comparison">
+      <article class="plan">
+        <h3>Free</h3>
+        <ul>
+          <li>3 saved computers</li>
+          <li>1 open session</li>
+          <li>Manual hostname or IP entry</li>
+          <li>Trackpad and desktop keys</li>
+          <li>Keychain credential storage</li>
+        </ul>
+      </article>
+      <article class="plan pro-plan">
+        <h3>Pro</h3>
+        <ul>
+          <li>Unlimited saved computers</li>
+          <li>Up to 8 open sessions</li>
+          <li>Nearby discovery via Bonjour and local scan</li>
+          <li>Optional iCloud connection sync</li>
+          <li>Weekly usage insights</li>
+        </ul>
+      </article>
+    </div>
+    <p class="plan-terms">Pro is available as a monthly or yearly subscription or a one-time lifetime purchase. The App Store shows local prices before purchase. Subscriptions renew automatically until canceled in your Apple Account. <a href="terms/">See terms</a>.</p>
+  </section>
+
+  <section class="wrap home-section requirements" aria-labelledby="requirements-title">
+    <div>
+      <h2 id="requirements-title">Before you connect.</h2>
+      <p>Make sure your computer is configured for remote access and reachable from your device.</p>
+      <a class="button" href="support/">Get setup help</a>
+    </div>
+    <div>
+      <details><summary>What does my computer need?</summary><p>Enable macOS Screen Sharing, a VNC server, or Windows Remote Desktop for desktop access. For a terminal session, enable SSH. File transfers use a configured SFTP or SMB server.</p></details>
+      <details><summary>Can I connect from another network?</summary><p>Use a VPN that can reach your computer, such as Tailscale. MdrnDuo does not provide a hosted relay service.</p></details>
+      <details><summary>Which sessions support clipboard and audio?</summary><p>Standard VNC supports Latin-1 clipboard text. High Performance Screen Sharing on compatible Macs supports additional clipboard formats and remote audio. RDP clipboard and RD Gateway are unavailable.</p></details>
+    </div>
+  </section>
 </main>
-<footer class="wrap footer">
-<div><nav aria-label="Legal"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a></nav>
-<p>Questions? <a href="mailto:skytekappledev@gmail.com">skytekappledev@gmail.com</a></p></div>
-<p>&copy; 2026 Skyler Martin. MdrnDuo is not affiliated with Apple, Microsoft, Tailscale, or Cisco.<br>Apple, iPhone, Mac and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+<footer class="wrap home-footer">
+  <div>
+    <a class="brand" href="./"><img src="assets/icon-180.png" width="44" height="44" alt=""><span>MdrnDuo</span></a>
+    <p>&copy; 2026 Skyler Martin</p>
+  </div>
+  <div>
+    <nav aria-label="Footer"><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav>
+    <a href="mailto:skytekappledev@gmail.com">skytekappledev@gmail.com</a>
+  </div>
+  <p class="trademarks">MdrnDuo is not affiliated with Apple, Microsoft, Tailscale, or Cisco. Apple, iPhone, Mac and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
 </footer>
 </body>
 </html>
