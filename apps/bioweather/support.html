@@ -10,6 +10,7 @@
   <link rel="icon" href="assets/app-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
   <link rel="stylesheet" href="style.css">
+  <script src="feedback.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main-content">Skip to content</a>
@@ -40,18 +41,5 @@
       <a href="terms.html">Terms</a>
     </nav>
   </footer>
-    <!-- Doorbell Support Widget -->
-    <script type="text/javascript">
-        window.doorbellOptions = {
-            "id": "14571",
-            "appKey": "pOjlQ0TWjoEJCYADl9ngqPIj99OYtnWud0S973jqBNfKyx7oUXRgOIEG0Y8PWe8O"
-        };
-        (function (w, d, t) {
-            var hasLoaded = false;
-            function l() { if (hasLoaded) { return; } hasLoaded = true; window.doorbellOptions.windowLoaded = true; var g = d.createElement(t); g.id = 'doorbellScript'; g.type = 'text/javascript'; g.crossOrigin = 'anonymous'; g.async = true; g.src = 'https://embed.doorbell.io/button/' + window.doorbellOptions['id'] + '?t=' + (new Date().getTime()); (d.getElementsByTagName('head')[0] || d.getElementsByTagName('body')[0]).appendChild(g); }
-            if (w.attachEvent) { w.attachEvent('onload', l); } else if (w.addEventListener) { w.addEventListener('load', l, false); } else { l(); }
-            if (d.readyState == 'complete') { l(); }
-        }(window, document, 'script'));
-    </script>
 </body>
 </html>

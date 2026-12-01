@@ -30,6 +30,8 @@
   <link rel="icon" href="assets/app-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
   <link rel="stylesheet" href="style.css">
+  <script src="feedback.js" defer></script>
+  <script src="app-tour.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main-content">Skip to content</a>
@@ -66,20 +68,57 @@
         <p class="eyebrow">Inside the app</p>
         <h2>From the forecast to your own patterns.</h2>
       </div>
-      <div class="tour-grid">
-        <figure>
-          <a class="screen-window sky" href="assets/forecast.webp" aria-label="View full Forecast screenshot"><img src="assets/forecast.webp" alt="Forecast screen with a 48-hour pressure trend and a best-day card" width="660" height="1434" loading="lazy"></a>
-          <figcaption><h3>Plan your day</h3><p>See when pressure is moving and which days look easier for the conditions you track.</p></figcaption>
-        </figure>
-        <figure>
-          <a class="screen-window violet" href="assets/insights.webp" aria-label="View full Insights screenshot"><img src="assets/insights.webp" alt="Free Insights showing the locked Weekly Recap preview and the log count for the last seven days" width="660" height="1435" loading="lazy"></a>
-          <figcaption><h3>Keep a symptom history</h3><p>Log how you feel alongside local conditions. With Pro, revisit more of your history and compare it with weather signals in Pattern Explorer.</p></figcaption>
-        </figure>
-        <figure>
-          <a class="screen-window forest" href="assets/research.webp" aria-label="View full Research screenshot"><img src="assets/research.webp" alt="Research library showing cited studies about weather and health" width="660" height="1435" loading="lazy"></a>
-          <figcaption><h3>Follow the evidence</h3><p>Open the research library to read the citations behind the weather factors in your outlook.</p></figcaption>
-        </figure>
+      <div class="feature-tour">
+        <div class="tour-nav" aria-label="Explore app screens">
+          <a href="#screen-today">Today</a>
+          <a href="#screen-forecast">Forecast</a>
+          <a href="#screen-insights">Insights</a>
+          <a href="#screen-research">Research</a>
+        </div>
+        <div class="tour-panels">
+          <article class="tour-panel" id="screen-today">
+            <div class="tour-story">
+              <h3>See what’s behind today’s outlook.</h3>
+              <p>Open Today for a readiness score, an outlook for each condition you track, and a breakdown of the local weather factors contributing to those scores.</p>
+              <ul><li>See local pressure, temperature, and humidity together.</li><li>Check in on days you feel well or log a symptom when it starts.</li><li>Open a condition’s outlook to see which weather signals contributed.</li></ul>
+            </div>
+            <figure class="tour-phone sky"><img src="assets/today.webp" alt="BioWeather Today showing a readiness score, condition outlooks, and local weather" width="660" height="1434" loading="lazy"></figure>
+          </article>
+          <article class="tour-panel" id="screen-forecast">
+            <div class="tour-story">
+              <h3>Pick a better day for your plans.</h3>
+              <p>Compare the outlook across days and see when barometric pressure is expected to change. Hourly readiness gives you a closer look at how the day may shift.</p>
+              <ul><li>Free includes a three-day outlook and 12 hours of readiness.</li><li>Pro extends the outlook to 10 days and lets you explore 48 hours of readiness.</li><li>Check the highlighted day when choosing a time for an outing.</li></ul>
+            </div>
+            <figure class="tour-phone forest"><img src="assets/forecast.webp" alt="BioWeather Forecast showing a pressure trend and a highlighted day" width="660" height="1434" loading="lazy"></figure>
+          </article>
+          <article class="tour-panel" id="screen-insights">
+            <div class="tour-story">
+              <h3>Give your symptom history more context.</h3>
+              <p>Review when symptoms started and how severe they felt. With Pro, compare those entries with recorded weather signals in Pattern Explorer or look back with Weekly Recap.</p>
+              <ul><li>Browse and search previous entries.</li><li>Review a week of logs, trends, and likely weather drivers with Pro.</li><li>Prepare a symptom and weather report to share at an appointment.</li></ul>
+            </div>
+            <figure class="tour-phone violet"><img src="assets/insights.webp" alt="BioWeather Insights showing Weekly Recap, health reports, and symptom log activity" width="660" height="1435" loading="lazy"></figure>
+          </article>
+          <article class="tour-panel" id="screen-research">
+            <div class="tour-story">
+              <h3>Read the studies behind the scores.</h3>
+              <p>Explore BioWeather’s research library by condition. Follow citations to the original studies and see how the app labels the strength of the evidence.</p>
+              <ul><li>Search by study, author, or weather factor.</li><li>Read summaries for the conditions you track.</li><li>Use the research alongside your own observations.</li></ul>
+            </div>
+            <figure class="tour-phone sky"><img src="assets/research.webp" alt="BioWeather's searchable research library with cited migraine studies" width="660" height="1435" loading="lazy"></figure>
+          </article>
+        </div>
       </div>
+    </section>
+    <section class="wrap conditions" aria-labelledby="conditions-title">
+      <div class="section-heading">
+        <h2 id="conditions-title">Track what matters to you.</h2>
+        <p class="intro">Choose two with Free or follow all seven with BioWeather Pro.</p>
+      </div>
+      <ul class="condition-list">
+        <li>Migraines</li><li>Joint pain</li><li>Sinus pressure</li><li>Allergies</li><li>Fatigue</li><li>Mood</li><li>Sleep quality</li>
+      </ul>
     </section>
     <section id="plans" class="plans">
       <div class="wrap plan-layout">
@@ -103,6 +142,17 @@
         </table>
       </div>
     </section>
+    <section class="wrap device-section" aria-labelledby="devices-title">
+      <div class="section-heading">
+        <p class="eyebrow">With BioWeather Pro</p>
+        <h2 id="devices-title">Keep the outlook close.</h2>
+      </div>
+      <div class="device-grid">
+        <article><h3>Pressure alerts</h3><p>Get a heads-up when a pressure front is expected, or turn on a morning outlook to start the day with your forecast.</p></article>
+        <article><h3>Widgets &amp; Live Activities</h3><p>See your outlook on the Home or Lock Screen. When a front is expected, follow it from the Lock Screen or Dynamic Island on compatible iPhones.</p></article>
+        <article><h3>Apple Watch</h3><p>Glance at your weather outlook and log a symptom from your wrist. Entries sync with BioWeather on your paired iPhone.</p></article>
+      </div>
+    </section>
     <section class="wrap weather-section" aria-labelledby="weather-title">
       <div class="weather-intro">
         <h2 id="weather-title">What changed in the weather?</h2>
@@ -114,6 +164,19 @@
         <div><dt>Temperature &amp; humidity</dt><dd>Record how you feel when a cold front or a humid afternoon changes your plans.</dd></div>
         <div><dt>Pollen &amp; air quality</dt><dd>Check available local readings alongside allergy or sinus symptoms.</dd></div>
       </dl>
+    </section>
+    <section class="wrap faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions about BioWeather</h2>
+      <details><summary>Can I start without a subscription?</summary><p>Yes. Free includes a three-day outlook, up to two tracked conditions, daily check-ins, and seven days of symptom history.</p></details>
+      <details><summary>What if I prefer to keep location access off?</summary><p>Choose a city manually and BioWeather will use that location for your outlook.</p></details>
+      <details><summary>Where are my symptom logs stored?</summary><p>BioWeather keeps symptom logs and risk calculations on your devices. It sends geographic coordinates to fetch local weather. <a href="privacy.html">Read the privacy policy</a>.</p></details>
+      <details><summary>Where do I find Pro pricing and trial offers?</summary><p>Open the Pro screen in the app for the current plans and any introductory offer available to your Apple Account.</p></details>
+      <details><summary>How do I send feedback?</summary><p>Use the feedback button on the site or email us from the <a href="support.html">Support page</a>.</p></details>
+    </section>
+    <section class="wrap closing" aria-labelledby="start-title">
+      <h2 id="start-title">Start with today’s outlook.</h2>
+      <p>Choose the conditions you track and see what the weather has in store.</p>
+      <a class="primary" href="https://apps.apple.com/us/app/bioweather-health/id6757349284">Get BioWeather on the App Store</a>
     </section>
     <p class="wrap medical">BioWeather is for general wellness and information. It is not a medical device and does not diagnose, treat, cure, or prevent disease. Consult a qualified healthcare professional about symptoms or treatment decisions.</p>
   </main>
