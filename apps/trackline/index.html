@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="theme-color" content="#fbfbfd">
   <title>Device Tracking &amp; Recovery for Small Fleets | Trackline</title>
   <meta name="description" content="Track and recover Windows and Mac devices from one dashboard. Get a live map, 30-day location history, and missing-device reports. Start free with three devices.">
   <link rel="canonical" href="https://skyconsult.dev/apps/trackline/">
@@ -120,198 +120,205 @@
 
   <main id="main-content">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-layout">
-        <div class="hero-copy">
-          <p class="eyebrow">Device tracking &amp; recovery</p>
-          <h1 id="hero-title">Find it fast.<br><em>Get it back.</em></h1>
-          <p class="intro">Track Windows and Mac devices from one dashboard. See your fleet on a live map, follow a device’s location trail, and act within seconds when a device goes missing.</p>
-          <div class="cta-row">
-            <a class="primary" href="https://trackline-4u6.pages.dev">Start free</a>
-            <a class="text-link" href="#pricing">See pricing</a>
-          </div>
+      <span class="aurora aurora-blue" aria-hidden="true"></span>
+      <span class="aurora aurora-violet" aria-hidden="true"></span>
+      <div class="wrap hero-copy reveal">
+        <p class="eyebrow">Device tracking &amp; recovery</p>
+        <h1 id="hero-title">Find it fast.<br><em>Get it back.</em></h1>
+        <p class="intro">Track Windows and Mac devices from one dashboard. See your fleet on a live map, follow a device’s location trail, and act within seconds when a device goes missing.</p>
+        <div class="cta-row">
+          <a class="primary" href="https://trackline-4u6.pages.dev">Start free</a>
+          <a class="text-link" href="#pricing">See pricing</a>
         </div>
-        <div class="hero-visual">
-          <div class="isobars" aria-hidden="true"></div>
-          <img class="dashboard" src="assets/dashboard-main.webp" width="1440" height="900" alt="Trackline dashboard with a device list and live fleet map" fetchpriority="high">
+      </div>
+      <div class="wrap hero-visual reveal">
+        <div class="browser">
+          <div class="browser-bar">
+            <span class="browser-dot" aria-hidden="true"></span>
+            <span class="browser-dot" aria-hidden="true"></span>
+            <span class="browser-dot" aria-hidden="true"></span>
+            <span class="live"><span aria-hidden="true"></span>Live</span>
+          </div>
+          <img class="dashboard-main" src="assets/dashboard-main.webp" width="1440" height="900" alt="Trackline dashboard with a device list and live fleet map" fetchpriority="high">
         </div>
       </div>
     </section>
 
-    <section id="features" class="wrap tour" aria-labelledby="features-title">
-      <div class="section-heading">
+    <section id="features" class="wrap section" aria-labelledby="features-title">
+      <div class="section-heading reveal">
         <p class="eyebrow">Inside the dashboard</p>
         <h2 id="features-title">Track your fleet and respond from one place.</h2>
       </div>
-      <div class="device-grid">
-        <article>
-          <h3>Live map &amp; location history</h3>
-          <p>See devices on the map with GPS or Wi-Fi location when available, plus an IP-based fallback. Follow each device’s trail for up to 30 days.</p>
-        </article>
-        <article>
-          <h3>Commands in about two seconds</h3>
-          <p>A persistent WebSocket doorbell prompts online devices to check in as soon as you send a command. Idle devices check in every 10 minutes.</p>
-        </article>
-        <article>
-          <h3>Lock, alert &amp; alarm</h3>
-          <p>Send a message, sound an alarm, or lock a Windows device with its native lock screen or a custom password overlay. Windows unlock clears Trackline’s lock state. <a href="install-mac.html#commands">See how Mac commands work</a>.</p>
-        </article>
-        <article>
-          <h3>Inventory &amp; activity</h3>
-          <p>Review device hardware and see when users sign in or out on Windows. Geofences can record boundary events and trigger an alert, lock, or alarm.</p>
-        </article>
-        <article>
-          <h3>Windows tamper resistance</h3>
-          <p>The agent and its watchdog restart each other if one stops. Hardened service permissions restrict who can stop them. Re-enroll after a reimage to reconnect to the same device record by hardware ID.</p>
-        </article>
-        <article>
-          <h3>Deployment &amp; account setup</h3>
-          <p>Roll out the signed Windows MSI silently with SCCM or Group Policy, or install the macOS agent. Each account has its own enrollment key and can use its own dashboard logo.</p>
-        </article>
-      </div>
-
-      <div class="feature-tour">
-        <article class="tour-panel">
-          <div class="tour-story">
+      <div class="bento">
+        <article class="tile tile-media span-2 row-2 row-3 reveal">
+          <div class="tile-copy">
             <p class="eyebrow">Missing mode</p>
             <h3>Get a report every two minutes.</h3>
             <p>Mark an online device as missing to collect its source IP, nearby Wi-Fi, and, when available, a screenshot and webcam photo. Mark it found to stop reports and captures.</p>
           </div>
-          <figure class="tour-screen forest">
-            <img class="dashboard" src="assets/dashboard-missing.webp" width="1440" height="900" alt="Trackline device details with missing-mode evidence reports" loading="lazy">
-          </figure>
+          <img src="assets/dashboard-missing.webp" width="1440" height="900" alt="Trackline device details with missing-mode evidence reports" loading="lazy">
         </article>
-        <article class="tour-panel">
-          <div class="tour-story">
+        <article class="tile span-2 reveal">
+          <h3>Live map &amp; location history</h3>
+          <p>See devices on the map with GPS or Wi-Fi location when available, plus an IP-based fallback. Follow each device’s trail for up to 30 days.</p>
+        </article>
+        <article class="tile reveal">
+          <p class="stat">2s</p>
+          <h3>Commands in about two seconds</h3>
+          <p>A persistent WebSocket doorbell prompts online devices to check in as soon as you send a command. Idle devices check in every 10 minutes.</p>
+        </article>
+        <article class="tile reveal">
+          <h3>Lock, alert &amp; alarm</h3>
+          <p>Send a message, sound an alarm, or lock a Windows device with its native lock screen or a custom password overlay. Windows unlock clears Trackline’s lock state. <a href="install-mac.html#commands">See how Mac commands work</a>.</p>
+        </article>
+        <article class="tile tile-media tile-phone span-2 row-2 reveal">
+          <div class="tile-copy">
             <h3>Check your fleet from your phone.</h3>
             <p>Open the web dashboard to review your device list, check the map, and see which devices are online or flagged as missing.</p>
           </div>
-          <figure class="tour-phone sky">
-            <img src="assets/dashboard-mobile.webp" width="780" height="1688" alt="Trackline web dashboard on a phone" loading="lazy">
-          </figure>
+          <img src="assets/dashboard-mobile.webp" width="780" height="1688" alt="Trackline web dashboard on a phone" loading="lazy">
+        </article>
+        <article class="tile span-2 reveal">
+          <h3>Inventory &amp; activity</h3>
+          <p>Review device hardware and see when users sign in or out on Windows. Geofences can record boundary events and trigger an alert, lock, or alarm.</p>
+        </article>
+        <article class="tile span-2 reveal">
+          <h3>Windows tamper resistance</h3>
+          <p>The agent and its watchdog restart each other if one stops. Hardened service permissions restrict who can stop them. Re-enroll after a reimage to reconnect to the same device record by hardware ID.</p>
+        </article>
+        <article class="tile span-2 reveal">
+          <h3>Deployment &amp; account setup</h3>
+          <p>Roll out the signed Windows MSI silently with SCCM or Group Policy, or install the macOS agent. Each account has its own enrollment key and can use its own dashboard logo.</p>
         </article>
       </div>
     </section>
 
-    <section class="wrap weather-section" aria-labelledby="privacy-title">
-      <div class="weather-intro">
-        <p class="eyebrow">Privacy boundaries</p>
-        <h2 id="privacy-title">What Trackline refuses to do</h2>
-        <p>Screen and camera captures happen only while a device is flagged as missing. Trackline collects no screenshots or webcam photos outside missing mode.</p>
-        <a class="text-link" href="privacy.html">Read the privacy policy</a>
+    <section class="dark-band" aria-labelledby="privacy-title">
+      <div class="wrap section split on-dark">
+        <div class="split-intro reveal">
+          <p class="eyebrow">Privacy boundaries</p>
+          <h2 id="privacy-title">What Trackline refuses to do</h2>
+          <p>Screen and camera captures happen only while a device is flagged as missing. Trackline collects no screenshots or webcam photos outside missing mode.</p>
+          <a class="text-link" href="privacy.html">Read the privacy policy</a>
+        </div>
+        <dl class="signal-list reveal">
+          <div><dt>No keylogging</dt><dd>Trackline never records keystrokes.</dd></div>
+          <div><dt>No file access for browsing or retrieval</dt><dd>The dashboard gives you no way to browse or download files from a device.</dd></div>
+          <div><dt>No microphone access</dt><dd>Missing reports use still images and collect no audio.</dd></div>
+          <div><dt>No factory reset</dt><dd>The guarded Windows wipe deletes selected files within user profiles.</dd></div>
+        </dl>
       </div>
-      <dl class="weather-signals">
-        <div><dt>No keylogging</dt><dd>Trackline never records keystrokes.</dd></div>
-        <div><dt>No file access for browsing or retrieval</dt><dd>The dashboard gives you no way to browse or download files from a device.</dd></div>
-        <div><dt>No microphone access</dt><dd>Missing reports use still images and collect no audio.</dd></div>
-        <div><dt>No factory reset</dt><dd>The guarded Windows wipe deletes selected files within user profiles.</dd></div>
-      </dl>
     </section>
 
     <section class="plans" aria-labelledby="comparison-title">
-      <div class="wrap plan-layout">
-        <div class="plan-copy">
+      <div class="wrap section">
+        <div class="section-heading reveal">
           <p class="eyebrow">Trackline vs. Prey</p>
           <h2 id="comparison-title">Compare fleet plans.</h2>
-          <p>Fleet prices are in USD per device per month with annual billing. The missing-report row specifies Prey’s personal plan separately.</p>
+          <p class="intro">Fleet prices are in USD per device per month with annual billing. The missing-report row specifies Prey’s personal plan separately.</p>
           <a class="text-link" href="https://preyproject.com/pricing">See Prey’s published pricing</a>
         </div>
-        <table class="comparison">
-          <caption class="visually-hidden">Trackline and Prey pricing and device recovery features</caption>
-          <thead><tr><th scope="col">Feature</th><th scope="col">Trackline</th><th scope="col">Prey</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Free plan</th><td>3 devices</td><td>No free plan</td></tr>
-            <tr><th scope="row">Paid fleet plans</th><td>$1.49–$2.19</td><td>$1.30–$2.25</td></tr>
-            <tr><th scope="row">Location history</th><td>30 days, including Free</td><td>1 month on fleet plans</td></tr>
-            <tr><th scope="row">Missing reports</th><td>Every 2 min, including Free</td><td>Every 10 or 20 min on Starter. Fleet plans offer 2, 5, 10, or 20 min.</td></tr>
-            <tr><th scope="row">Remote wipe</th><td>Guarded Windows wipe, Pro and up</td><td>Custom wipe, Protection and up ($1.95+)</td></tr>
-            <tr><th scope="row">Geofence actions such as auto-lock</th><td>Pro and up</td><td>Protection and up ($1.95+)</td></tr>
-          </tbody>
-        </table>
+        <div class="comparison-wrap reveal">
+          <table class="comparison">
+            <caption class="visually-hidden">Trackline and Prey pricing and device recovery features</caption>
+            <thead><tr><th scope="col">Feature</th><th scope="col">Trackline</th><th scope="col">Prey</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Free plan</th><td>3 devices</td><td>No free plan</td></tr>
+              <tr><th scope="row">Paid fleet plans</th><td>$1.49–$2.19</td><td>$1.30–$2.25</td></tr>
+              <tr><th scope="row">Location history</th><td>30 days, including Free</td><td>1 month on fleet plans</td></tr>
+              <tr><th scope="row">Missing reports</th><td>Every 2 min, including Free</td><td>Every 10 or 20 min on Starter. Fleet plans offer 2, 5, 10, or 20 min.</td></tr>
+              <tr><th scope="row">Remote wipe</th><td>Guarded Windows wipe, Pro and up</td><td>Custom wipe, Protection and up ($1.95+)</td></tr>
+              <tr><th scope="row">Geofence actions such as auto-lock</th><td>Pro and up</td><td>Protection and up ($1.95+)</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
-    <section id="pricing" class="wrap device-section" aria-labelledby="pricing-title">
-      <div class="section-heading">
-        <h2 id="pricing-title">Start with three devices free.</h2>
-        <p class="intro">Paid plans are priced in USD per device. Annual rates and monthly options are shown below.</p>
-      </div>
-      <div class="device-grid pricing-grid">
-        <article>
-          <h3>Free</h3>
-          <p class="price">$0</p>
-          <p>Up to three devices, one user.</p>
-          <ul>
-            <li>Full tracking and 30-day location history</li>
-            <li>Remote lock, alarm, and alert</li>
-            <li>Missing-mode reports every two minutes</li>
-            <li>Hardware inventory and user logon activity</li>
-          </ul>
-          <a class="primary" href="https://trackline-4u6.pages.dev">Start free</a>
-        </article>
-        <article>
-          <h3>Pro</h3>
-          <p class="price">$1.49 <span>/ device / month</span></p>
-          <p>$17.88 per device billed yearly<br>$1.79 per device with monthly billing</p>
-          <p>Unlimited devices. Everything in Free, plus</p>
-          <ul>
-            <li>Guarded Windows user-profile wipe</li>
-            <li>Geofence actions</li>
-            <li>Custom dashboard branding</li>
-            <li>Priority command delivery</li>
-          </ul>
-        </article>
-        <article>
-          <h3>Team</h3>
-          <p class="price">$2.19 <span>/ device / month</span></p>
-          <p>$26.28 per device billed yearly<br>$2.69 per device with monthly billing</p>
-          <p>Everything in Pro, plus</p>
-          <ul>
-            <li>Multi-user accounts and roles</li>
-            <li>Audit-log export</li>
-            <li>Priority support</li>
-          </ul>
-        </article>
+    <section id="pricing" class="pricing-band" aria-labelledby="pricing-title">
+      <div class="wrap section">
+        <div class="section-heading reveal">
+          <h2 id="pricing-title">Start with three devices free.</h2>
+          <p class="intro">Paid plans are priced in USD per device. Annual rates and monthly options are shown below.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="reveal">
+            <h3>Free</h3>
+            <p class="price">$0</p>
+            <p>Up to three devices, one user.</p>
+            <ul>
+              <li>Full tracking and 30-day location history</li>
+              <li>Remote lock, alarm, and alert</li>
+              <li>Missing-mode reports every two minutes</li>
+              <li>Hardware inventory and user logon activity</li>
+            </ul>
+            <a class="primary" href="https://trackline-4u6.pages.dev">Start free</a>
+          </article>
+          <article class="featured reveal">
+            <h3>Pro</h3>
+            <p class="price">$1.49 <span>/ device / month</span></p>
+            <p>$17.88 per device billed yearly<br>$1.79 per device with monthly billing</p>
+            <p>Unlimited devices. Everything in Free, plus</p>
+            <ul>
+              <li>Guarded Windows user-profile wipe</li>
+              <li>Geofence actions</li>
+              <li>Custom dashboard branding</li>
+              <li>Priority command delivery</li>
+            </ul>
+          </article>
+          <article class="reveal">
+            <h3>Team</h3>
+            <p class="price">$2.19 <span>/ device / month</span></p>
+            <p>$26.28 per device billed yearly<br>$2.69 per device with monthly billing</p>
+            <p>Everything in Pro, plus</p>
+            <ul>
+              <li>Multi-user accounts and roles</li>
+              <li>Audit-log export</li>
+              <li>Priority support</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="wrap weather-section" aria-labelledby="security-title">
-      <div class="weather-intro">
+    <section class="wrap section split" aria-labelledby="security-title">
+      <div class="split-intro reveal">
         <p class="eyebrow">Security</p>
         <h2 id="security-title">Reviewed and hardened.</h2>
         <p>Two reviewers independently examined the Trackline source in December 2026. The hardening release addressed findings in the dashboard, API, and Windows agent.</p>
         <a class="text-link" href="https://github.com/Skytek65/trackline/releases/tag/v2.6.0">Read the v2.6.0 release notes</a>
       </div>
-      <dl class="weather-signals">
+      <dl class="signal-list reveal">
         <div><dt>Dashboard and passwords</dt><dd>Fixed a stored cross-site scripting issue and added PBKDF2 password hashing with 600,000 iterations.</dd></div>
         <div><dt>Windows lock and wipe</dt><dd>Named-pipe verification protects the password-lock helper. Guarded wipe avoids Windows junctions.</dd></div>
         <div><dt>Evidence and enrollment</dt><dd>Image validation checks file signatures. Re-registration of a recently active device requires approval in the dashboard.</dd></div>
       </dl>
     </section>
 
-    <section id="downloads" class="wrap device-section downloads" aria-labelledby="downloads-title">
-      <div class="section-heading">
+    <section id="downloads" class="wrap section downloads" aria-labelledby="downloads-title">
+      <div class="section-heading reveal">
         <p class="eyebrow">Downloads</p>
         <h2 id="downloads-title">Install Trackline on your devices.</h2>
       </div>
-      <div class="device-grid">
-        <article>
+      <div class="bento bento-2">
+        <article class="tile solid reveal">
           <h3>Windows</h3>
           <p>Signed v2.6.0 MSI for Windows 10 and 11. Install manually or deploy silently with SCCM or Group Policy.</p>
           <a class="text-link" href="https://github.com/Skytek65/trackline/releases/tag/v2.6.0">Get the Windows MSI</a>
           <a class="text-link" href="install-windows.html">Windows install guide</a>
         </article>
-        <article>
+        <article class="tile solid reveal">
           <h3>macOS</h3>
           <p>The macOS client runs in the signed-in user’s session. Allow screen, camera, and location access for the full range of reporting.</p>
           <a class="text-link" href="https://github.com/Skytek65/trackline/releases">Find the macOS ZIP</a>
           <a class="text-link" href="install-mac.html">macOS install guide</a>
         </article>
       </div>
-      <a class="text-link" href="https://github.com/Skytek65/trackline/releases">All GitHub releases</a>
+      <a class="text-link reveal" href="https://github.com/Skytek65/trackline/releases">All GitHub releases</a>
     </section>
 
-    <section class="wrap faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Questions about Trackline</h2>
+    <section class="wrap section faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="reveal">Questions about Trackline</h2>
       <details>
         <summary>What’s included in Free?</summary>
         <p>One user can track up to three devices with 30-day location history, remote lock, alarm and alert, missing reports, hardware inventory, and logon activity.</p>
@@ -327,10 +334,12 @@
       <a class="text-link" href="support.html">More questions and support</a>
     </section>
 
-    <section class="wrap closing" aria-labelledby="start-title">
-      <h2 id="start-title">Add your first device.</h2>
-      <p>Create an account and use its enrollment key to connect your Windows or Mac device.</p>
-      <a class="primary" href="https://trackline-4u6.pages.dev">Start free</a>
+    <section class="wrap" aria-labelledby="start-title">
+      <div class="closing reveal">
+        <h2 id="start-title">Add your first device.</h2>
+        <p>Create an account and use its enrollment key to connect your Windows or Mac device.</p>
+        <a class="primary" href="https://trackline-4u6.pages.dev">Start free</a>
+      </div>
     </section>
   </main>
 
@@ -346,5 +355,6 @@
       <a href="https://trackline-4u6.pages.dev">Sign in</a>
     </nav>
   </footer>
+  <script src="site.js" defer></script>
 </body>
 </html>
