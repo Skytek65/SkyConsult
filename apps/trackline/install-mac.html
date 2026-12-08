@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <title>Install Trackline on macOS · Trackline</title>
+  <meta name="description" content="Enroll a Mac in Trackline and learn which macOS permissions enable location, screenshots, and camera stills.">
+  <link rel="canonical" href="https://skyconsult.dev/apps/trackline/install-mac.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="wrap masthead">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Trackline</a>
+    <nav aria-label="Main navigation">
+      <a href="./#features">Product</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="support.html">Support</a>
+      <a href="./#downloads">Install</a>
+      <a href="https://trackline-4u6.pages.dev">Sign in</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <header class="page-header">
+      <div class="wrap">
+        <h1 id="page-title">Install Trackline on macOS</h1>
+        <p class="intro">Install the Trackline LaunchAgent from the signed-in Mac user’s session.</p>
+      </div>
+    </header>
+    <article class="wrap page-copy" aria-labelledby="page-title">
+      <h2>Requirements</h2>
+      <p>You’ll need macOS 14 or later and your account’s enrollment key from the <a href="https://trackline-4u6.pages.dev">Trackline dashboard</a>. The release ZIP bundles a prebuilt agent, so no developer tools are required; Xcode or the Xcode Command Line Tools (Swift 5.9 or later) are only needed if you build from the source package instead. The agent runs while the installing user is signed in.</p>
+
+      <h2>Install and enroll</h2>
+      <ol>
+        <li>
+          <p>Find <code>trackline-mac-1.0.0.zip</code> on the <a href="https://github.com/Skytek65/trackline/releases">GitHub releases page</a>. In Terminal, go to the download folder and extract the ZIP.</p>
+          <pre><code>unzip trackline-mac-1.0.0.zip -d trackline-mac-1.0.0
+cd trackline-mac-1.0.0</code></pre>
+          <p>The extracted folder contains a prebuilt <code>trackline-mac</code> binary next to the install script, and the installer uses it as-is — no build step and no Xcode required. If you run <code>install.sh</code> from a <a href="https://github.com/Skytek65/trackline">Trackline source</a> checkout instead (the <code>client-mac</code> folder, where no prebuilt binary sits beside the script), it falls back to building the Swift package in place, which does require Xcode or the Command Line Tools.</p>
+        </li>
+        <li>
+          <p>Run the installer as the signed-in user. Replace the quoted placeholder with your account’s enrollment key.</p>
+          <pre><code>./install.sh --api-url https://trackline-api.skytek65.workers.dev \
+  --enrollment-key "&lt;your account enrollment key&gt;"</code></pre>
+        </li>
+        <li>Approve a Keychain prompt if macOS asks. Run <code>~/Library/Trackline/trackline-mac status</code> to check for a device ID, then look for the Mac in your dashboard’s device list.</li>
+      </ol>
+
+      <h2>Grant macOS privacy permissions (TCC)</h2>
+      <p>Open <strong>System Settings → Privacy &amp; Security</strong> for the user running Trackline. macOS may list the agent only after it first requests access.</p>
+      <ul>
+        <li><strong>Screen Recording</strong> (called <strong>Screen &amp; System Audio Recording</strong> on some versions) allows a still image of the main display during missing mode. Trackline records no audio.</li>
+        <li><strong>Camera</strong> allows one webcam still per missing-mode check-in when a camera is available.</li>
+        <li><strong>Location Services</strong> enables device-derived location and can make nearby Wi-Fi identifiers available. If the Mac cannot provide a location fix, the service can fall back to a coarse IP estimate.</li>
+      </ul>
+      <p>Screen and camera access are first requested during missing mode. Follow any macOS prompt to restart the agent. If permission is withheld or capture is unavailable, the report can show an explanation in place of the image.</p>
+
+      <h2 id="commands">How lock works on Mac</h2>
+      <p>Trackline’s lock command asks macOS to start the screen saver and put the display to sleep. Under <strong>System Settings → Lock Screen</strong>, set the password requirement after the screen saver begins or display turns off to <strong>Immediately</strong> for a password prompt on wake. The Mac’s own password policy controls sign-in.</p>
+      <p>Mac unlock acknowledges the command without changing macOS sign-in state. The Windows password overlay and guarded wipe are unavailable on Mac.</p>
+
+      <h2>Uninstall</h2>
+      <p>From the installer folder, run the uninstall script as the same user who installed it.</p>
+      <pre><code>./uninstall.sh</code></pre>
+      <p>The script unloads the LaunchAgent and removes its local files and login Keychain item. The device record remains in the dashboard.</p>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Trackline</a>
+    <span>© 2026 Trackline</span>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="install-windows.html">Windows guide</a>
+      <a href="install-mac.html" aria-current="page">macOS guide</a>
+      <a href="https://trackline-4u6.pages.dev">Sign in</a>
+    </nav>
+  </footer>
+</body>
+</html>

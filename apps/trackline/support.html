@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <title>Support &amp; FAQ · Trackline</title>
+  <meta name="description" content="Get help enrolling Trackline devices, using recovery commands, setting up permissions, and troubleshooting an offline device.">
+  <link rel="canonical" href="https://skyconsult.dev/apps/trackline/support.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="wrap masthead">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Trackline</a>
+    <nav aria-label="Main navigation">
+      <a href="./#features">Product</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="./#downloads">Install</a>
+      <a href="https://trackline-4u6.pages.dev">Sign in</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <header class="page-header">
+      <div class="wrap">
+        <h1 id="page-title">Support &amp; FAQ</h1>
+        <p class="intro">Set up your account, connect your devices, and troubleshoot tracking or recovery.</p>
+      </div>
+    </header>
+    <article class="wrap page-copy" aria-labelledby="page-title">
+      <h2>Contact support</h2>
+      <p>Use the <a href="/#contact">SkyConsult contact form</a> for Trackline help. Include your operating system, agent version, and a description of the issue. Keep your password and enrollment key private.</p>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details>
+          <summary>How does enrollment work?</summary>
+          <p>Sign in to the <a href="https://trackline-4u6.pages.dev">Trackline dashboard</a> and copy your account’s enrollment key from Settings. Supply the key and the API URL when you install the agent. When the agent first registers, the device appears in that account’s device list. Use the separate enrollment key for each account you manage.</p>
+        </details>
+        <details>
+          <summary>What happens when I lock or unlock a device?</summary>
+          <p>On Windows, choose the native Windows lock or a Trackline password overlay that runs inside the signed-in session. Unlock clears Trackline’s lock state. If Windows is still at its own lock screen, the user still signs in with their Windows credentials. On macOS, lock starts the screen saver and sleeps the display, and the Mac’s own password setting controls access on wake. <a href="install-mac.html#commands">Read the Mac command details</a>.</p>
+        </details>
+        <details>
+          <summary>What happens when I wipe a device?</summary>
+          <p>On Windows, a guarded wipe deletes the selected files within user profiles and reports what it deleted. System paths and profile roots are outside the allowed scope. Trackline has no factory reset, and the macOS agent does not support wipe.</p>
+        </details>
+        <details>
+          <summary>What does missing mode collect?</summary>
+          <p>While a device is flagged as missing and connected, it sends a report every two minutes with nearby Wi-Fi information and its source IP, plus a screenshot and webcam still when the session, permissions, and hardware allow. A report can show why an image was unavailable. Mark the device found to stop reports and captures.</p>
+        </details>
+        <details>
+          <summary>How long does Trackline keep location history and reports?</summary>
+          <p>Trackline prunes location history and missing-mode reports, including their images, after 30 days. It creates new evidence reports only while the device is flagged missing. <a href="privacy.html">Read the privacy policy</a>.</p>
+        </details>
+        <details>
+          <summary>Which platforms can I enroll?</summary>
+          <p>Trackline has agents for Windows 10 and 11 and macOS 14 or later. Use the <a href="install-windows.html">Windows guide</a> or <a href="install-mac.html">macOS guide</a> for requirements and installation. The dashboard runs in a browser.</p>
+        </details>
+        <details>
+          <summary>Can I deploy with SCCM?</summary>
+          <p>Yes. Import the signed MSI as a Windows Installer application, set the silent installation properties, and use the version’s ProductCode for detection. Follow the <a href="install-windows.html#sccm">SCCM deployment steps</a>.</p>
+        </details>
+        <details>
+          <summary>What does Trackline never collect?</summary>
+          <p>Trackline never logs keystrokes, records microphone audio, or retrieves file contents. It provides no remote file browser. Screen and webcam capture only run during missing mode.</p>
+        </details>
+        <details>
+          <summary>How do I change my account name or dashboard logo?</summary>
+          <p>In dashboard Settings, save your organization name under Profile. To add a logo on a plan that includes branding, use the Logo section to upload a PNG, JPEG, or WebP file up to 200 KB.</p>
+        </details>
+        <details>
+          <summary>Why is a device offline?</summary>
+          <p>Check the device’s network connection and the last check-in time in the dashboard. On Windows, confirm the Trackline service is running. On Mac, confirm the user is signed in and run <code>~/Library/Trackline/trackline-mac status</code>. If the agent has never checked in, verify the API URL and the enrollment key for the account you’re viewing.</p>
+        </details>
+        <details>
+          <summary>How do I re-enroll after a reimage?</summary>
+          <p>Reinstall the agent with the same account’s enrollment key. Trackline uses the hardware ID to reconnect the device to its existing record. If re-registration is blocked because the old record was recently active, open that device in the dashboard, select <strong>Allow re-registration</strong>, and retry enrollment within 15 minutes.</p>
+        </details>
+      </section>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Trackline</a>
+    <span>© 2026 Trackline</span>
+    <nav aria-label="Footer">
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="install-windows.html">Windows guide</a>
+      <a href="install-mac.html">macOS guide</a>
+      <a href="https://trackline-4u6.pages.dev">Sign in</a>
+    </nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <title>Privacy Policy · Trackline</title>
+  <meta name="description" content="How Trackline handles device location, inventory, activity, missing-mode evidence, and account data.">
+  <link rel="canonical" href="https://skyconsult.dev/apps/trackline/privacy.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="wrap masthead">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Trackline</a>
+    <nav aria-label="Main navigation">
+      <a href="./#features">Product</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="support.html">Support</a>
+      <a href="./#downloads">Install</a>
+      <a href="https://trackline-4u6.pages.dev">Sign in</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <header class="page-header">
+      <div class="wrap">
+        <h1 id="page-title">Privacy Policy</h1>
+      </div>
+    </header>
+    <article class="wrap page-copy" aria-labelledby="page-title">
+      <p><strong>Draft</strong></p>
+      <p>This Privacy Policy explains how Trackline handles information when you use the device agents, cloud dashboard, and product website.</p>
+
+      <h2>1. Device data</h2>
+      <p>Trackline receives location and timestamps for enrolled devices and uses them to show the current location and history trail. Location can come from GPS or Wi-Fi, with an IP-based estimate when a device location is unavailable.</p>
+      <p>Trackline collects device identifiers and hardware inventory, including information about the device model and components. The activity log records events such as user logon and logoff, registration, and recovery command activity. A hardware identifier helps match an authorized re-enrollment to an existing device record after a reimage.</p>
+
+      <h2>2. Missing-mode evidence</h2>
+      <p>While an enrolled device is flagged missing, Trackline creates an evidence report every two minutes when the agent is connected. Reports can contain location, the source IP address, nearby Wi-Fi information, a screenshot, and a webcam still. Images depend on the device’s hardware, permissions, and session state. Marking the device found stops new missing-mode reports and captures.</p>
+
+      <h2>3. Data Trackline never collects</h2>
+      <p>Trackline never logs keystrokes, records microphone audio, or collects files or their contents. The service has no remote file browsing or retrieval. Screenshots and webcam stills are collected only in missing mode.</p>
+
+      <h2>4. Hosting and retention</h2>
+      <p>The Trackline dashboard and API are hosted on Cloudflare. Device records, location history, activity events, and missing-mode evidence are stored in Cloudflare D1. A scheduled cleanup prunes locations, activity events, and missing-mode reports and their images after 30 days.</p>
+
+      <h2>5. Account data</h2>
+      <p>Trackline uses your email address and password verifier for account access. It uses account-specific enrollment keys to associate devices with the right account. Trackline stores the organization name and logo you provide for dashboard branding. If you contact support, SkyConsult receives the information you submit in your request.</p>
+
+      <h2>6. Contact us</h2>
+      <p>Send privacy questions through the <a href="/#contact">SkyConsult contact form</a>.</p>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Trackline</a>
+    <span>© 2026 Trackline</span>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="install-windows.html">Windows guide</a>
+      <a href="install-mac.html">macOS guide</a>
+      <a href="https://trackline-4u6.pages.dev">Sign in</a>
+    </nav>
+  </footer>
+</body>
+</html>

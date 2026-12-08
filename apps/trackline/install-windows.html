@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <title>Install Trackline on Windows · Trackline</title>
+  <meta name="description" content="Install the signed Trackline Windows MSI, deploy silently with SCCM, and verify device enrollment in the dashboard.">
+  <link rel="canonical" href="https://skyconsult.dev/apps/trackline/install-windows.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="wrap masthead">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Trackline</a>
+    <nav aria-label="Main navigation">
+      <a href="./#features">Product</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="support.html">Support</a>
+      <a href="./#downloads">Install</a>
+      <a href="https://trackline-4u6.pages.dev">Sign in</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <header class="page-header">
+      <div class="wrap">
+        <h1 id="page-title">Install Trackline on Windows</h1>
+        <p class="intro">Use the signed MSI to enroll one device or deploy it across your fleet with SCCM or Group Policy.</p>
+      </div>
+    </header>
+    <article class="wrap page-copy" aria-labelledby="page-title">
+      <h2>Requirements</h2>
+      <ul>
+        <li>Windows 10 or Windows 11 (x64) and the x64 .NET 8 runtime or later.</li>
+        <li>Administrator access for a manual install or a system-context deployment.</li>
+        <li>Your account’s enrollment key from the <a href="https://trackline-4u6.pages.dev">Trackline dashboard</a>.</li>
+        <li><code>Trackline-v2.6.0-signed.msi</code> from the <a href="https://github.com/Skytek65/trackline/releases/tag/v2.6.0">v2.6.0 release</a>. If your package uses Trackline’s fleet signing certificate, deploy the public certificate to the machine’s Trusted Root Certification Authorities and Trusted Publishers stores before rollout.</li>
+      </ul>
+
+      <h2>Install manually</h2>
+      <p>Open an elevated Command Prompt in the folder with the MSI. Replace the quoted placeholder with your own enrollment key, leaving the quotes in place.</p>
+      <pre><code>msiexec /i Trackline-v2.6.0-signed.msi /qn APIURL=https://trackline-api.skytek65.workers.dev ENROLLMENTKEY="&lt;your account enrollment key&gt;"</code></pre>
+      <p><code>/i</code> installs the package, <code>/qn</code> runs without an installer interface, and <code>/norestart</code> suppresses automatic restarts. <code>APIURL</code> sets the service endpoint and <code>ENROLLMENTKEY</code> assigns the device to your account.</p>
+
+      <h2 id="sccm">Deploy with SCCM</h2>
+      <ol>
+        <li>In <strong>Software Library → Applications</strong>, select <strong>Create Application</strong> and import the signed MSI as a Windows Installer application.</li>
+        <li>Edit the deployment type’s installation program to use the command above. Add <code>/norestart</code> and set the behavior to <strong>Install for system</strong> whether or not a user is logged on.</li>
+        <li>Add the x64 .NET runtime as a dependency if it isn’t already on the target image.</li>
+        <li>Use a Windows Installer detection rule for the MSI’s <code>ProductCode</code>. The v2.6.0 ProductCode is in the <a href="https://github.com/Skytek65/trackline/releases/tag/v2.6.0">GitHub release notes</a>.</li>
+        <li>Distribute the application content and deploy it to your device collection. When you upgrade, update the installation program to use the new MSI filename and update the Windows Installer detection rule to use the new ProductCode. Update the uninstall program if it references the old MSI or ProductCode.</li>
+      </ol>
+      <p>For Group Policy deployments, use an MSI transform to supply <code>APIURL</code> and <code>ENROLLMENTKEY</code> in a computer-assigned software installation package.</p>
+
+      <h2>Verify enrollment</h2>
+      <ol>
+        <li>Confirm the <strong>Trackline</strong> and <strong>TracklineWatchdog</strong> services are running on the target device.</li>
+        <li>Sign in to the dashboard with the account whose enrollment key you used. Find the device by hostname in the device list and check its last check-in.</li>
+        <li>Open the device to verify inventory and location once it has reported in. For a reimaged device, see <a href="support.html#faq-title">the re-enrollment FAQ</a> if the existing record blocks enrollment.</li>
+      </ol>
+
+      <h2>Uninstall</h2>
+      <p>From an elevated Command Prompt, run this command from the folder containing the MSI for the installed version. You can also use the installed version’s ProductCode in place of the MSI filename.</p>
+      <pre><code>msiexec /x Trackline-v2.6.0-signed.msi /qn /norestart</code></pre>
+      <p>Uninstalling removes the services and program files. The MSI leaves the local enrollment identity and logs in place for a reinstall.</p>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Trackline</a>
+    <span>© 2026 Trackline</span>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="install-windows.html" aria-current="page">Windows guide</a>
+      <a href="install-mac.html">macOS guide</a>
+      <a href="https://trackline-4u6.pages.dev">Sign in</a>
+    </nav>
+  </footer>
+</body>
+</html>
